@@ -512,5 +512,5 @@ streamlit run app.py
 ## 👨‍💻 Author
 
 **Siddhant Panigrahi**
-B.Tech in Computer Science
-Biju Patnaik University of Technology (BPUT)
+- B.Tech in Computer Science
+- Biju Patnaik University of Technology (BPUT)
